@@ -6,13 +6,16 @@
 <title>GUYLOCER RADIO - SDR EN VIVO</title>
 <style>
 body{background:#0a0a0a;color:white;font-family:Arial;text-align:center;margin:0;padding:20px}
-h1{color:#ffcc00;font-size:28px}
+h1{color:#ffcc00;font-size:28px;margin:10px}
 p{color:#aaa}
 .card{background:#1a1a1a;border:2px solid #333;border-radius:15px;padding:15px;margin:12px auto;max-width:500px}
-.card h2{margin:5px;color:#ffcc00}
+.card h2{margin:5px;color:#ffcc00;font-size:19px}
 .card a{display:block;background:#ffcc00;color:black;font-weight:bold;text-decoration:none;padding:12px;border-radius:10px;margin-top:10px}
 .card a:hover{background:white}
-.badge{background:#222;padding:5px 10px;border-radius:20px;font-size:12px}
+.badge{background:#222;padding:5px 10px;border-radius:20px;font-size:12px;display:inline-block;margin:3px}
+.verde{border-color:#00ff88}
+.verde h2{color:#00ff88}
+.verde a{background:#00ff88}
 .volver{color:#ffcc00}
 </style>
 </head>
@@ -20,15 +23,56 @@ p{color:#aaa}
 
 <h1>📻 GUYLOCER RADIO - SDR</h1>
 <p>Escucha radio de todo el mundo en vivo, con radios reales conectadas a internet.</p>
-<p>Si uno está lleno, prueba otro 👇</p>
 
+<!-- ============ SIN LIMITE ============ -->
+<div class="card verde">
+<h2>♾️ SDR SIN LÍMITE - SIN COLA, SIN TIEMPO</h2>
+<p>Estos NO te sacan. Puedes entrar cuando quieras y quedarte horas.</p>
+<span class="badge" style="background:#00ff88;color:black">SIN LÍMITE ✅</span>
+</div>
+
+<div class="card verde">
+<h2>🇳🇱 HOLANDA - Univ. Twente - EL MÁS FAMOSO</h2>
+<p>El WebSDR más usado del mundo. Entra todo el mundo a la vez.</p>
+<span class="badge">SIN LÍMITE - 0-30 MHz</span>
+<a href="http://websdr.ewi.utwente.nl:8901/" target="_blank">ESCUCHAR SIN LÍMITE →</a>
+</div>
+
+<div class="card verde">
+<h2>🇷🇺 RUSIA - Barnaul</h2>
+<p>22dx.ru WebSDR</p>
+<span class="badge">SIN LÍMITE - HF / VHF</span>
+<a href="http://46.241.39.39:8901/" target="_blank">ESCUCHAR RUSIA →</a>
+</div>
+
+<div class="card verde">
+<h2>🇭🇷 CROACIA - Krizevci</h2>
+<p>WebSDR 9A1CRA</p>
+<span class="badge">SIN LÍMITE - VLF / HF</span>
+<a href="http://9a1cra.ddns.net:8902/" target="_blank">ESCUCHAR CROACIA →</a>
+</div>
+
+<div class="card verde">
+<h2>🇺🇾 URUGUAY - Montevideo</h2>
+<p>Monitoreo Onda Media - OpenWebRX</p>
+<span class="badge">SIN LÍMITE - Onda Media</span>
+<a href="http://201.217.131.106:7900/" target="_blank">ESCUCHAR URUGUAY →</a>
+</div>
+
+<div class="card verde">
+<h2>🌍 TODOS LOS SIN LÍMITE</h2>
+<p>Lista completa de WebSDR del mundo</p>
+<span class="badge">SIN LÍMITE</span>
+<a href="http://www.websdr.org/" target="_blank">VER TODOS LOS WEBSDR →</a>
+</div>
+
+<!-- ============ KIWISDR ============ -->
 <div class="card">
 <h2>🌍 MAPA MUNDIAL DE SDR</h2>
 <p>Todos los receptores del mundo en un mapa</p>
 <span class="badge">KiwiSDR + WebSDR + OpenWebRX</span>
 <a href="https://rx-tx.info/map-sdr-receivers" target="_blank">ABRIR MAPA →</a>
 <a href="http://kiwisdr.com/public/" target="_blank">LISTA OFICIAL KIWISDR →</a>
-<a href="http://www.websdr.org/" target="_blank">LISTA OFICIAL WEBSDR →</a>
 </div>
 
 <div class="card">
@@ -88,14 +132,7 @@ p{color:#aaa}
 </div>
 
 <div class="card">
-<h2>🇭🇷 CROACIA</h2>
-<p>WebSDR Krizevci</p>
-<span class="badge">VLF / HF</span>
-<a href="http://9a1cra.ddns.net:8902/" target="_blank">ESCUCHAR CROACIA →</a>
-</div>
-
-<div class="card">
-<h2>🇺🇾 URUGUAY - Montevideo</h2>
+<h2>🇺🇾 URUGUAY - KiwiSDR</h2>
 <p>CX8BIT - 0-30 MHz</p>
 <span class="badge">KiwiSDR</span>
 <a href="http://cx8bit.proxy.kiwisdr.com:8073/" target="_blank">ESCUCHAR URUGUAY →</a>
