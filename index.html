@@ -3,70 +3,107 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Guylocer SDR - KiwiSDR & WebSDR</title>
+<title>GUYLOCER RADIO - SDR EN VIVO</title>
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{background:#000;color:#fff;font-family:Arial,sans-serif;padding:20px}
-  .top{text-align:center;padding:20px 0}
-  h1{font-size:38px}
-  h1 span{color:#00ff88}
-  p{color:#aaa;margin-top:8px}
-  .buscador{max-width:600px;margin:20px auto}
-  input{width:100%;padding:15px;border-radius:12px;border:2px solid #333;background:#111;color:#fff;font-size:16px}
-  .grid{max-width:800px;margin:0 auto;display:grid;gap:12px}
-  .card{background:#111;border:1px solid #333;border-radius:15px;padding:16px;display:flex;justify-content:space-between;align-items:center}
-  .card b{font-size:18px}
-  .card small{color:#aaa;display:block;margin-top:4px}
-  .tag{font-size:11px;padding:4px 8px;border-radius:20px;background:#222}
-  .tag.kiwi{color:#00ff88;border:1px solid #00ff88}
-  .tag.web{color:#00aaff;border:1px solid #00aaff}
-  .tag.w888{color:#ffaa00;border:1px solid #ffaa00}
-  a.btn{background:#00ff88;color:#000;text-decoration:none;font-weight:bold;padding:10px 16px;border-radius:10px;white-space:nowrap}
-  .seccion{max-width:800px;margin:30px auto 10px;font-size:20px;font-weight:bold}
-  .footer{text-align:center;color:#666;margin:30px;font-size:13px}
+body{background:#0a0a0a;color:white;font-family:Arial;text-align:center;margin:0;padding:20px}
+h1{color:#ffcc00;font-size:28px}
+p{color:#aaa}
+.card{background:#1a1a1a;border:2px solid #333;border-radius:15px;padding:15px;margin:12px auto;max-width:500px}
+.card h2{margin:5px;color:#ffcc00}
+.card a{display:block;background:#ffcc00;color:black;font-weight:bold;text-decoration:none;padding:12px;border-radius:10px;margin-top:10px}
+.card a:hover{background:white}
+.badge{background:#222;padding:5px 10px;border-radius:20px;font-size:12px}
+.volver{color:#ffcc00}
 </style>
 </head>
 <body>
-  <div class="top">
-    <div style="font-size:60px">📡</div>
-    <h1>GUYLOCER <span>SDR</span></h1>
-    <p>Escucha radios de todo el mundo • KiwiSDR • WEB-888 • WebSDR</p>
-  </div>
 
-  <div class="buscador">
-    <input id="buscar" placeholder="🔍 Buscar por país, ciudad..." oninput="filtrar()">
-  </div>
+<h1>📻 GUYLOCER RADIO - SDR</h1>
+<p>Escucha radio de todo el mundo en vivo, con radios reales conectadas a internet.</p>
+<p>Si uno está lleno, prueba otro 👇</p>
 
-  <div class="seccion">🌍 Listas Oficiales - Todos los receptores</div>
-  <div class="grid">
-    <div class="card"><div><b>Mapa KiwiSDR - Todos</b><small>Todos los KiwiSDR del mundo en vivo</small></div><a class="btn" href="http://rx.linkfanel.net/" target="_blank">Abrir</a></div>
-    <div class="card"><div><b>KiwiSDR Public List</b><small>kiwisdr.com/public</small></div><a class="btn" href="http://kiwisdr.com/public/" target="_blank">Abrir</a></div>
-    <div class="card"><div><b>WebSDR.org - Lista Oficial</b><small>Todos los WebSDR</small></div><a class="btn" href="http://www.websdr.org/" target="_blank">Abrir</a></div>
-  </div>
+<div class="card">
+<h2>🌍 MAPA MUNDIAL DE SDR</h2>
+<p>Todos los receptores del mundo en un mapa</p>
+<span class="badge">KiwiSDR + WebSDR + OpenWebRX</span>
+<a href="https://rx-tx.info/map-sdr-receivers" target="_blank">ABRIR MAPA →</a>
+<a href="http://kiwisdr.com/public/" target="_blank">LISTA OFICIAL KIWISDR →</a>
+<a href="http://www.websdr.org/" target="_blank">LISTA OFICIAL WEBSDR →</a>
+</div>
 
-  <div class="seccion">🥝 KiwiSDR / WEB-888 - España y Europa</div>
-  <div class="grid" id="lista">
-    <div class="card" data-t="españa madrid kiwi"><div><b>KiwiSDR Madrid - España</b><small>Madrid, España • HF + VHF • <span class="tag kiwi">KIWI</span></small></div><a class="btn" href="http://madrid.kiwisdr.com:8073/" target="_blank">Escuchar</a></div>
-    <div class="card" data-t="españa barcelona kiwi"><div><b>KiwiSDR Barcelona - España</b><small>Barcelona, España • HF • <span class="tag kiwi">KIWI</span></small></div><a class="btn" href="http://barcelona.kiwisdr.com:8073/" target="_blank">Escuchar</a></div>
-    <div class="card" data-t="españa logroño la rioja web 888"><div><b>WEB-888 Logroño - La Rioja</b><small>Logroño, España • Tu zona • <span class="tag w888">WEB-888</span></small></div><a class="btn" href="http://rx.linkfanel.net/" target="_blank">Buscar</a></div>
-    <div class="card" data-t="holanda paises bajos twente websdr"><div><b>WebSDR Twente - Holanda</b><small>El más famoso del mundo • <span class="tag web">WEBSDR</span></small></div><a class="btn" href="http://websdr.ewi.utwente.nl:8901/" target="_blank">Escuchar</a></div>
-    <div class="card" data-t="alemania berlin kiwi"><div><b>KiwiSDR Berlín - Alemania</b><small>Berlín, Alemania • <span class="tag kiwi">KIWI</span></small></div><a class="btn" href="http://dl0shf.kiwisdr.com:8073/" target="_blank">Escuchar</a></div>
-    <div class="card" data-t="francia paris kiwi"><div><b>KiwiSDR París - Francia</b><small>París, Francia • <span class="tag kiwi">KIWI</span></small></div><a class="btn" href="http://kiwisdr.com/public/" target="_blank">Buscar</a></div>
-    <div class="card" data-t="rusia moscu kiwi"><div><b>KiwiSDR Moscú - Rusia</b><small>Moscú, Rusia • <span class="tag kiwi">KIWI</span></small></div><a class="btn" href="http://kiwisdr.com/public/" target="_blank">Buscar</a></div>
-    <div class="card" data-t="eeuu usa america websdr"><div><b>WebSDR USA - Norteamérica</b><small>USA • <span class="tag web">WEBSDR</span></small></div><a class="btn" href="http://www.websdr.org/" target="_blank">Buscar</a></div>
-    <div class="card" data-t="mexico websdr kiwi"><div><b>KiwiSDR México</b><small>México • <span class="tag kiwi">KIWI</span></small></div><a class="btn" href="http://kiwisdr.com/public/" target="_blank">Buscar</a></div>
-    <div class="card" data-t="argentina brasil sudamerica"><div><b>KiwiSDR Argentina / Brasil</b><small>Sudamérica • <span class="tag kiwi">KIWI</span></small></div><a class="btn" href="http://kiwisdr.com/public/" target="_blank">Buscar</a></div>
-  </div>
+<div class="card">
+<h2>🇺🇸 USA - California</h2>
+<p>KFS Omni - Half Moon Bay</p>
+<span class="badge">0-30 MHz - HF</span>
+<a href="http://69.27.184.58:8073/" target="_blank">ESCUCHAR CALIFORNIA →</a>
+</div>
 
-  <div class="footer">© 2026 Guylocer SDR 777 - Sergio Pro 772 • Para radioaficionados</div>
+<div class="card">
+<h2>🇺🇸 USA - San Jose, California</h2>
+<p>Henry W6REK - 0 to 15 MHz</p>
+<span class="badge">VLF / LF / MF / HF</span>
+<a href="http://75.144.20.99:8073/" target="_blank">ESCUCHAR SAN JOSE →</a>
+</div>
 
-<script>
-  function filtrar(){
-    let q = document.getElementById('buscar').value.toLowerCase();
-    document.querySelectorAll('#lista .card').forEach(c=>{
-      c.style.display = c.dataset.t.includes(q) ? 'flex' : 'none';
-    });
-  }
-</script>
+<div class="card">
+<h2>🇨🇭 SUIZA - Goldingen</h2>
+<p>HB9FLO - 0-32 MHz</p>
+<span class="badge">VLF / HF / VHF</span>
+<a href="http://80.75.112.98:8073/" target="_blank">ESCUCHAR SUIZA →</a>
+</div>
+
+<div class="card">
+<h2>🇨🇭 SUIZA - Rebstein</h2>
+<p>HB9AZT SIGINT</p>
+<span class="badge">0-30 MHz</span>
+<a href="http://62.2.184.6:8073/" target="_blank">ESCUCHAR REBSTEIN →</a>
+</div>
+
+<div class="card">
+<h2>🇩🇪 ALEMANIA / CHEQUIA</h2>
+<p>DX.CZ - Marianske Lazne</p>
+<span class="badge">0-30 MHz</span>
+<a href="http://109.164.114.15:8073/" target="_blank">ESCUCHAR EUROPA →</a>
+</div>
+
+<div class="card">
+<h2>🇮🇸 ISLANDIA</h2>
+<p>TF3GZ Raufarhofn</p>
+<span class="badge">0-30 MHz - Auroras / HF</span>
+<a href="http://78.40.253.65:80/" target="_blank">ESCUCHAR ISLANDIA →</a>
+</div>
+
+<div class="card">
+<h2>🇨🇦 CANADÁ - Alberta</h2>
+<p>0-30 MHz SDR - Lamont</p>
+<span class="badge">VLF / LF / MF / HF</span>
+<a href="http://72.172.110.98:8175/" target="_blank">ESCUCHAR CANADÁ →</a>
+</div>
+
+<div class="card">
+<h2>🇵🇱 POLONIA</h2>
+<p>SP1EXB - Stare Wierzchowo</p>
+<span class="badge">0-30 MHz</span>
+<a href="http://87.251.229.127:8073/" target="_blank">ESCUCHAR POLONIA →</a>
+</div>
+
+<div class="card">
+<h2>🇭🇷 CROACIA</h2>
+<p>WebSDR Krizevci</p>
+<span class="badge">VLF / HF</span>
+<a href="http://9a1cra.ddns.net:8902/" target="_blank">ESCUCHAR CROACIA →</a>
+</div>
+
+<div class="card">
+<h2>🇺🇾 URUGUAY - Montevideo</h2>
+<p>CX8BIT - 0-30 MHz</p>
+<span class="badge">KiwiSDR</span>
+<a href="http://cx8bit.proxy.kiwisdr.com:8073/" target="_blank">ESCUCHAR URUGUAY →</a>
+</div>
+
+<br>
+<a class="volver" href="index.html">⬅ Volver a GUYLOCER RADIO</a>
+<p style="font-size:12px;margin-top:20px">Links de receptores públicos de rx-tx.info / kiwisdr.com / websdr.org. Si uno no abre, es que está lleno o apagado, prueba otro.</p>
+
 </body>
-  </html>
+</html>
